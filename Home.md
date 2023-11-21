@@ -1,4 +1,4 @@
-# Legal Knowledge
+## Legal Knowledge
 
 Welcome to the Legal Knowledge Hub, your comprehensive resource for legal information and documentation.
 
