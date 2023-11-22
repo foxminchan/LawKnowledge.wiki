@@ -1,0 +1,77 @@
+# Why sponsor us?
+
+<p align="justify">
+
+By sponsoring the Law Knowledge, you are contributing to the improvement of the application and helping to ensure its long-term sustainability. Your sponsorship will help us to continue to develop and maintain the application, provide support to users, and keep the application secure and up-to-date.
+
+- **Continued Development:** Your contributions fund ongoing development efforts, allowing us to add new features, enhance performance, and improve user experience.
+
+- **Community Support:** Sponsorship helps us provide timely assistance to users, address issues, and respond to feature requests through our support channels.
+
+- **Documentation and Training:** We can create comprehensive documentation and educational materials to help users make the most of the application.
+
+- **Bug Fixes and Security:** Your sponsorship helps ensure the application remains secure and free from critical issues.
+
+![image](https://github.com/foxminchan/LawKnowledge/assets/56079798/139c64a8-3bae-4bfe-86aa-f3f6b429e3b3)
+
+</p>
+
+# How to Sponsor?
+
+<p align="justify">
+
+Sponsorships can be done via [GitHub Sponsors](https://github.com/sponsors/foxminchan), [Kofi](https://ko-fi.com/foxminchan), [Patreon](https://www.patreon.com/foxminchan) or [Buy Me a Coffee](https://www.buymeacoffee.com/foxminchan). You can choose to sponsor us monthly or yearly. We appreciate any amount you can give, and we will make sure your sponsorship goes a long way. Invoices can be obtained via GitHub's payment system. Both monthly-recurring sponsorships and one-time donations are accepted. Recurring sponsorships are entitled to logo placements as specified in Sponsorship Tiers.
+
+If you have any questions or require further information about sponsorship, please feel free to contact our sponsorship team at [nguyenxuannhan407@gmail.com](mailto:nguyenxuannhan407@gmail.com).
+
+</p>
+
+# Sponsor as a Business
+
+<p align="justify">
+
+Does your company use Law Knowledge? Do you want to help us continue to develop and maintain the application? Then consider sponsoring us. Your logo will be displayed on the Law Knowledge website and in the application itself. You can also choose to sponsor us anonymously.
+
+The Law Knowledge is used by thousands of companies and organizations around the world. By sponsoring us, you are helping to ensure the long-term sustainability of the application and the continued development of new features.
+
+</p>
+
+# Sponsor as an Individual
+
+<p align="justify">
+
+If you are an individual user and have enjoyed the productivity of using Law Knowledge, consider donating as a sign of appreciation - like buying us coffee once in a while. Many of our team members accept sponsorships and donations via GitHub Sponsors.
+
+You can also choose to sponsor us anonymously.
+
+</p>
+
+# Sponsorship Tiers
+
+<p align="justify">
+
+We offer five tiers of sponsorship:
+
+- **🥇 Gold (VND 10,000,000/month):**
+
+  - Logo placement on the Law Knowledge website.
+  - Logo placement in the [README](https://github.com/foxminchan/LawKnowledge#readme) of the Law Knowledge repository.
+
+- **🥈 Silver (VND 5,000,000/month):**
+
+  - Logo placement on the Law Knowledge website.
+  - Logo placement in the [README](https://github.com/foxminchan/LawKnowledge#readme) of the Law Knowledge repository.
+
+- **🥉 Bronze (VND 2,000,000/month):**
+
+  - Logo placement in the [README](https://github.com/foxminchan/LawKnowledge#readme) of the Law Knowledge repository.
+
+- **🏅 Supporter (VND 1,000,000/month):**
+
+  - Logo placement in the [README](https://github.com/foxminchan/LawKnowledge#readme) of the Law Knowledge repository.
+
+- **🍺 Generous Backer (VND 100,000/month):**
+
+  - An email from us thanking you for your support.
+
+</p>
