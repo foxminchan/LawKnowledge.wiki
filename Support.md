@@ -1,6 +1,4 @@
-# Community Support
-
-## Need help?
+# Need help?
 
 This project is maintained by a dedicated group of people.
 
@@ -10,7 +8,7 @@ community, or the team via:
 - [GitHub Discussions](https://github.com/foxminchan/LawKnowledge/discussions)
 - [Telegram](https://t.me/+bz74heXQgBwwOWRl).
 
-## Donate
+# Donate
 
 If you like this project, please consider donating to support it. Support will allow the maintainers to dedicate more time for maintenance and new features for everyone.
 
