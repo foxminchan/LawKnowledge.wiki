@@ -1,0 +1,17 @@
+# Community Support
+
+## Need help?
+
+This project is maintained by a dedicated group of people.
+
+If you need help with the Law Knowledge Base, you can reach out to the
+community, or the team via:
+
+- [GitHub Discussions](https://github.com/foxminchan/LawKnowledge/discussions)
+- [Telegram](https://t.me/+bz74heXQgBwwOWRl).
+
+## Donate
+
+If you like this project, please consider donating to support it. Support will allow the maintainers to dedicate more time for maintenance and new features for everyone.
+
+Thank you to everyone who will or has donated money to the collective and therefore has supported the project and everyone who contributed to it. It really means a lot ❤️
