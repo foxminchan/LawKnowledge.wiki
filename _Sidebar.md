@@ -10,6 +10,6 @@
 
 ### Guidline
 
-- [[Developer Guidelines](Developer-Guidelines)
+- [Developer Guidelines](Developer-Guidelines)
 - [Commit Guideline](Commit-Guideline)
 - [Versioning Guidelines](Versioning-Guidelines)
