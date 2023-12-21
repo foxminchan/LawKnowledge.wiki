@@ -7,3 +7,9 @@
 ### Getting started
 
 - [System Requirements](System-Requirements)
+
+### Guidline
+
+- [[Developer Guidelines](Developer-Guidelines)
+- [Commit Guideline](Commit-Guideline)
+- [Versioning Guidelines](Versioning-Guidelines)
